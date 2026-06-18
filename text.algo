@@ -1,0 +1,17 @@
+ALGORITHM ll
+VAR
+ st: STRING
+ nv:= 0
+ nw:= 1
+ nc:= 0
+BEGIN
+  read (sv)
+ for nc from 0 to length(sv) - 1 DO
+   IF (sv[nc] = ' ') THEN
+     nv := nv + 1
+   ELSE
+     nw := nw + 1
+   ENDIF
+write (nw,nv,nc)
+    
+END
